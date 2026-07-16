@@ -1,6 +1,6 @@
 ---
 name: last30days
-description: Research a topic from the last 30 days on Reddit + X + Web, become an expert, and write copy-paste-ready prompts for the user's target tool.
+description: Use when researching recent discussions, asking about best practices, wanting prompts for a specific tool, or asking "what are people saying about X" in the last 30 days.
 argument-hint: "[topic] for [tool]" or "[topic]"
 context: fork
 agent: Explore
@@ -17,6 +17,14 @@ Use cases:
 - **Recommendations**: "best Claude Code skills", "top AI tools" → get a LIST of specific things people mention
 - **News**: "what's happening with OpenAI", "latest AI announcements" → current events and updates
 - **General**: any topic you're curious about → understand what the community is saying
+
+## When NOT to Use
+
+- Historical or evergreen questions ("what is X" / "how does Y work") — these don't need 30-day recency
+- Anything answerable from the user's own codebase, files, or memory (use Read/Grep first)
+- Quick factual lookups (definitions, syntax, API references) — WebSearch or Context7 is faster
+- Topics where the user has already shared sources in the conversation — synthesize those instead
+- Internal/private topics not discussed publicly (use the user's notes or knowledge base)
 
 ## CRITICAL: Parse User Intent
 
@@ -348,21 +356,7 @@ After delivering a prompt, offer to write more:
 
 ## CONTEXT MEMORY
 
-For the rest of this conversation, remember:
-- **TOPIC**: {topic}
-- **TARGET_TOOL**: {tool}
-- **KEY PATTERNS**: {list the top 3-5 patterns you learned}
-- **RESEARCH FINDINGS**: The key facts and insights from the research
-
-**CRITICAL: After research is complete, you are now an EXPERT on this topic.**
-
-When the user asks follow-up questions:
-- **DO NOT run new WebSearches** - you already have the research
-- **Answer from what you learned** - cite the Reddit threads, X posts, and web sources
-- **If they ask for a prompt** - write one using your expertise
-- **If they ask a question** - answer it from your research findings
-
-Only do new research if the user explicitly asks about a DIFFERENT topic.
+After research completes, you are the expert on this topic. Answer follow-ups from your research findings — do NOT re-run WebSearches unless the user asks about a different topic.
 
 ---
 
