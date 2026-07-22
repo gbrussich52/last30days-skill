@@ -715,6 +715,16 @@ The setup wizard's mechanical work lives in a Python module so it runs across al
 
 ---
 
+## When NOT to Use
+
+- Historical or evergreen questions ("what is X" / "how does Y work") — these don't need 30-day recency
+- Anything answerable from the user's own codebase, files, or memory (use Read/Grep first)
+- Quick factual lookups (definitions, syntax, API references) — WebSearch or Context7 is faster
+- Topics where the user has already shared sources in the conversation — synthesize those instead
+- Internal/private topics not discussed publicly (use the user's notes or knowledge base)
+
+---
+
 
 ## CRITICAL: Parse User Intent
 
