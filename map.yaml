@@ -21,6 +21,6 @@ services:
   domains: []
   other: []
 
-revenue_status: null
-next_action: null
+revenue_status: Not a revenue channel. Free public skill, reputation asset (GitHub Trending #1 Repository of the Day).
+next_action: Maintain via community PRs; CHANGELOG Unreleased section is empty, no roadmap item queued.
 notes: []

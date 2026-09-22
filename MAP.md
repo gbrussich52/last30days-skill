@@ -30,10 +30,10 @@ None matched. May be genuinely unautomated, or the loop's path doesn't name this
 claude-skills-public, PUBLIC on GitHub.
 
 ## Revenue status
-Not on record, add `revenue_status:` to map.yaml.
+Not a revenue channel. Free public skill, reputation asset (GitHub Trending #1 Repository of the Day).
 
 ## Next action
-Not on record, add `next_action:` to map.yaml.
+Maintain via community PRs; CHANGELOG Unreleased section is empty, no roadmap item queued.
 
 ---
 Regenerate: `python3 scripts/map/genprojectmap.py last30days-skill`. Edit `last30days-skill/map.yaml` for anything wrong above, not this file.
