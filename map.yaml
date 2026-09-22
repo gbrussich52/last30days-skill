@@ -1,0 +1,26 @@
+# last30days-skill/map.yaml, hand-written facts scripts/map/genprojectmap.py cannot detect from
+# disk. Edit this file, not the generated MAP.md next to it. Schema: see
+# scripts/map/projectmap_lib.py module docstring. Regenerate MAP.md after editing:
+#   python3 scripts/map/genprojectmap.py last30days-skill
+
+purpose: "PUBLIC, the /last30days skill: agent-led search across Reddit, X, YouTube, HN and more"
+tier: T1
+status: Public repo, has PR assets
+stack: Markdown skill + media
+relates_to:
+  - claude-skills-public
+
+# One row per public-facing channel: kind is site|youtube|facebook|etsy|email|x|
+# tiktok|discord|other. status is live|building|planned|paused.
+channels: []  # none on record, add rows here
+
+services:
+  supabase_schema: null
+  stripe_account: null
+  meta_ad_account: null
+  domains: []
+  other: []
+
+revenue_status: null
+next_action: null
+notes: []
